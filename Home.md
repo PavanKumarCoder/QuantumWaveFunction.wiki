@@ -2,4 +2,15 @@ This is a Unity 3D simulation project that plots the Quantum Wave Function of a 
 
 ![](https://user-images.githubusercontent.com/67342383/103144042-b9920680-4776-11eb-94c8-1d31b7b1b9f4.png)
 
-By default it plots the Superposition of n =1 and 2. To change it, you can either enter a single number or a group of comma seperated numbers in the provided textbox and click submit.
+By default it plots the Superposition of n =1 and 2. To change it, you can either enter a single number or a group of comma separated numbers in the provided text box and click submit.
+
+Navigation:
+1. Keyboard arrow keys.
+2. Mouse with left click to look around.
+3. Mouse with right click to pan around.
+4. Scroll wheel for zooming.
+
+Future Updates:
+Normalization fixes during superposition.
+
+Feel free to fork it and make necessary updates/corrections.
