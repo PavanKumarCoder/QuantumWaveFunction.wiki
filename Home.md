@@ -14,3 +14,7 @@ Future Updates:
 Normalization fixes during superposition.
 
 Feel free to fork it and make necessary updates/corrections.
+
+Note:
+1. The value of hbar was set to 0.001 so that the animation is not very slow.
+2. 10 seconds elapse for every frame.
